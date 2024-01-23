@@ -20,12 +20,15 @@ En la pagina web, se listara todas las reservas de la empresa que inicie sesión
 ### Perfil
 Se mostrará la información relevante, como la foto de perfil, el nombre, correo electrónico así mismo se podrá realizar actualización de los datos, eliminación de la cuenta si lo desea y cierre de sesión.
 
-# Usuario Cliente
+## Usuario Cliente
 ### Home
-###
-###
-###
-
+Es el espacio central donde puedes gestionar todas tus reservas para diversas empresas desde un solo lugar y poder tener la ubicación de tal local.
+### Mis reservas
+Puede revisar un historial completo de reservas pasadas y futuras. Además, tendrán la capacidad de realizar modificaciones, cancelaciones o ajustes según sea necesario. 
+### Perfil
+Se mostrará la información relevante, como la foto de perfil, el nombre, correo electrónico así mismo se podrá realizar actualización de los datos, eliminación de la cuenta si lo desea y cierre de sesión.
+### Calendario
+Descubre la comodidad de gestionar tus turnos o citas, con un enfoque especial en la gestión detallada de horarios, desde el calendario.
 
 
 
