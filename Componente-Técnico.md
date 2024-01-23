@@ -14,7 +14,7 @@
 * [Sass](https://sass-lang.com/)
 * [Vite](https://vitejs.dev/)
 # Características
-## Usuario empresa
+## Usuario Empresa
 ### Mis reservas
 En la pagina web, se listara todas las reservas de la empresa que inicie sesión.
 ### Perfil
