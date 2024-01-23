@@ -20,6 +20,12 @@ En la pagina web, se listara todas las reservas de la empresa que inicie sesión
 ### Perfil
 Se mostrará la información relevante, como la foto de perfil, el nombre, correo electrónico así mismo se podrá realizar actualización de los datos, eliminación de la cuenta si lo desea y cierre de sesión.
 
+# Usuario Cliente
+### Home
+###
+###
+###
+
 
 
 
