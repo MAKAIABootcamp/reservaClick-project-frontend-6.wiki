@@ -13,3 +13,6 @@
 * [Chakra](https://chakra-ui.com/)
 * [Sass](https://sass-lang.com/)
 * [Vite](https://vitejs.dev/)
+# Características
+
+
