@@ -1,4 +1,5 @@
 # Generalidades
+## Esta aplicación web, esta construida con:
 * [React Js](https://react.dev/)
 * [Firebase](https://firebase.google.com/?hl=es)
 * [Firestore](https://firebase.google.com/docs/firestore)
